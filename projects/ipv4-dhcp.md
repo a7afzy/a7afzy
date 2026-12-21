@@ -26,9 +26,11 @@ With a server on another subnet, a relay can forward the local request. The rela
 
 ## Why two machines can behave differently during an outage
 
+![Illustrative eight-hour DHCP lease, renewing at four hours and rebinding at seven](../assets/dhcp-timers.svg)
+
 A host with a valid lease can normally continue using its address while it tries to renew. At T1 the client attempts renewal with the original server. At T2 it attempts rebinding with any available server. Unless the server supplies other values, T1 and T2 default to 50% and 87.5% of the lease duration. When the lease expires, the client must stop using that leased address.
 
-A newly connected host may therefore fail immediately while an existing host continues working. That difference is useful evidence when diagnosing a network.
+For example, suppose a laptop receives an eight-hour lease at 09:00 and the DHCP server goes down at 10:00. With the default timers, the laptop first tries to renew at 13:00, then tries to rebind at 16:00. If neither succeeds, the lease expires at 17:00. A new laptop connecting at 10:01 may have been unable to get an address all day.
 
 ## References
 

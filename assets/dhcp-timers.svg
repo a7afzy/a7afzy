@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Eight-hour DHCP lease timeline</title>
+<desc id="desc">Renewal starts at hour four and rebinding at hour seven. Without an extension, the client must stop using its address at hour eight.</desc>
+<rect x="0" y="0" width="1280" height="720" fill="#F7FAFA" rx="0" />
+<text x="54" y="60" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#00765F" letter-spacing="1">IPv4    /    DHCP LEASE TIMING</text>
+<text x="1224" y="60" text-anchor="end" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="400" fill="#476073" letter-spacing="1">SYED AFFAN WAKIL</text>
+<text x="52" y="131" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="54" font-weight="700" fill="#112B40" letter-spacing="-1.1">What happens if the DHCP server goes offline?</text>
+<text x="54" y="177" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="400" fill="#476073" letter-spacing="0">An eight-hour lease with default timers. Assume the client receives no further replies.</text>
+<line x1="72" y1="258" x2="72" y2="381" stroke="#B4C7CD" stroke-width="2" />
+<text x="72" y="241" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="26" font-weight="700" fill="#112B40" letter-spacing="0">0 h</text>
+<line x1="214" y1="286" x2="214" y2="365" stroke="#CBD9DE" stroke-width="2" />
+<text x="214" y="279" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="18" font-weight="400" fill="#476073" letter-spacing="0">1 h</text>
+<line x1="356" y1="286" x2="356" y2="365" stroke="#CBD9DE" stroke-width="2" />
+<text x="356" y="279" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="18" font-weight="400" fill="#476073" letter-spacing="0">2 h</text>
+<line x1="498" y1="286" x2="498" y2="365" stroke="#CBD9DE" stroke-width="2" />
+<text x="498" y="279" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="18" font-weight="400" fill="#476073" letter-spacing="0">3 h</text>
+<line x1="640" y1="258" x2="640" y2="381" stroke="#B4C7CD" stroke-width="2" />
+<text x="640" y="241" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="26" font-weight="700" fill="#112B40" letter-spacing="0">4 h</text>
+<line x1="782" y1="286" x2="782" y2="365" stroke="#CBD9DE" stroke-width="2" />
+<text x="782" y="279" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="18" font-weight="400" fill="#476073" letter-spacing="0">5 h</text>
+<line x1="924" y1="286" x2="924" y2="365" stroke="#CBD9DE" stroke-width="2" />
+<text x="924" y="279" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="18" font-weight="400" fill="#476073" letter-spacing="0">6 h</text>
+<line x1="1066" y1="258" x2="1066" y2="381" stroke="#B4C7CD" stroke-width="2" />
+<text x="1066" y="241" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="26" font-weight="700" fill="#112B40" letter-spacing="0">7 h</text>
+<line x1="1208" y1="258" x2="1208" y2="381" stroke="#B4C7CD" stroke-width="2" />
+<text x="1208" y="241" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="26" font-weight="700" fill="#112B40" letter-spacing="0">8 h</text>
+<rect x="72" y="297" width="568" height="56" fill="#166758" rx="0" />
+<text x="356" y="333" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#FFFFFF" letter-spacing="0">BOUND</text>
+<rect x="640" y="297" width="426" height="56" fill="#245776" rx="0" />
+<text x="853" y="333" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#FFFFFF" letter-spacing="0">RENEWING</text>
+<rect x="1066" y="297" width="142" height="56" fill="#A74915" rx="0" />
+<text x="1137" y="333" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#FFFFFF" letter-spacing="0">REBINDING</text>
+<text x="55" y="423" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="22" font-weight="700" fill="#00765F" letter-spacing="0">T1    /    4 h</text>
+<text x="55" y="472" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="33" font-weight="700" fill="#112B40" letter-spacing="0">Renew</text>
+<text x="55" y="520" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="400" fill="#476073" letter-spacing="0">The client asks its original</text>
+<text x="55" y="554" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="400" fill="#476073" letter-spacing="0">server to extend the lease.</text>
+<text x="462" y="423" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="22" font-weight="700" fill="#245776" letter-spacing="0">T2    /    7 h</text>
+<text x="462" y="472" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="33" font-weight="700" fill="#112B40" letter-spacing="0">Rebind</text>
+<text x="462" y="520" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="400" fill="#476073" letter-spacing="0">The client broadcasts to</text>
+<text x="462" y="554" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="400" fill="#476073" letter-spacing="0">reach any available server.</text>
+<text x="879" y="423" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="22" font-weight="700" fill="#A0460D" letter-spacing="0">EXPIRY    /    8 h</text>
+<text x="879" y="472" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="33" font-weight="700" fill="#112B40" letter-spacing="0">Stop using the IP</text>
+<text x="879" y="520" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="400" fill="#476073" letter-spacing="0">With no renewal, the client</text>
+<text x="879" y="554" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="25" font-weight="400" fill="#476073" letter-spacing="0">must give up the address.</text>
+<line x1="54" y1="605" x2="1224" y2="605" stroke="#B4C7CD" stroke-width="1.6" />
+<text x="54" y="653" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#112B40" letter-spacing="0">A new device can fail to get an address while an existing client still works.</text>
+<text x="54" y="692" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476073" letter-spacing="0">Illustrative example using RFC 2131 §4.4.5. The server can specify different renewal and rebinding times.</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">Bench results for a regulated power supply</title>
+<desc id="desc">DC output fell from 6.13 to 6.06 V. Initial heavy-load ripple was 24.8 mV and a later reading was 32 mV against a 31 mV target.</desc>
+<rect x="0" y="0" width="1280" height="720" fill="#F7FAFA" rx="0" />
+<text x="54" y="60" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#00765F" letter-spacing="1">POWER ELECTRONICS    /    BENCH RESULTS</text>
+<text x="1224" y="60" text-anchor="end" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="400" fill="#476073" letter-spacing="1">SYED AFFAN WAKIL</text>
+<text x="52" y="131" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="54" font-weight="700" fill="#112B40" letter-spacing="-1.1">How stable was the 6.2 V supply?</text>
+<text x="54" y="177" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="400" fill="#476073" letter-spacing="0">Two load conditions, followed by a repeat measurement of output ripple at the heavier load.</text>
+<text x="54" y="247" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#00765F" letter-spacing="1">DC OUTPUT</text>
+<text x="662" y="247" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#00765F" letter-spacing="1">OUTPUT RIPPLE</text>
+<line x1="624" y1="232" x2="624" y2="579" stroke="#CADADD" stroke-width="2" />
+<text x="54" y="300" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="39" font-weight="700" fill="#112B40" letter-spacing="0">70 mV drop</text>
+<text x="662" y="300" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="39" font-weight="700" fill="#112B40" letter-spacing="0">31 mV limit</text>
+<text x="54" y="341" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="400" fill="#476073" letter-spacing="0">Load current increased by 423.6 mA.</text>
+<text x="662" y="341" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="400" fill="#476073" letter-spacing="0">Peak-to-peak readings at the output.</text>
+<line x1="95" y1="391" x2="95" y2="532" stroke="#BACDD4" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="95" y="566" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="400" fill="#476073" letter-spacing="0">6.00 V</text>
+<line x1="239" y1="391" x2="239" y2="532" stroke="#BACDD4" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="239" y="566" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="400" fill="#476073" letter-spacing="0">6.05 V</text>
+<line x1="383" y1="391" x2="383" y2="532" stroke="#BACDD4" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="383" y="566" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="400" fill="#476073" letter-spacing="0">6.10 V</text>
+<line x1="527" y1="391" x2="527" y2="532" stroke="#BACDD4" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="527" y="566" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="400" fill="#476073" letter-spacing="0">6.15 V</text>
+<line x1="95" y1="413" x2="527" y2="413" stroke="#C4D3DA" stroke-width="2" />
+<circle cx="469.3999999999997" cy="413" r="10" fill="#00765F"/>
+<text x="483.3999999999997" y="401" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#00765F" letter-spacing="0">6.13 V</text>
+<text x="95" y="393" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#112B40" letter-spacing="0">54.0 mA</text>
+<line x1="95" y1="507" x2="527" y2="507" stroke="#C4D3DA" stroke-width="2" />
+<circle cx="267.7999999999989" cy="507" r="10" fill="#00765F"/>
+<text x="281.7999999999989" y="495" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#00765F" letter-spacing="0">6.06 V</text>
+<text x="95" y="487" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#112B40" letter-spacing="0">477.6 mA</text>
+<text x="662" y="407" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#112B40" letter-spacing="0">Light</text>
+<rect x="760" y="386" width="80" height="28" fill="#157765" rx="3" />
+<text x="853" y="408" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="22" font-weight="700" fill="#112B40" letter-spacing="0">8.0 mV</text>
+<text x="662" y="469" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#112B40" letter-spacing="0">Heavy</text>
+<rect x="760" y="448" width="248" height="28" fill="#157765" rx="3" />
+<text x="1021" y="470" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="22" font-weight="700" fill="#112B40" letter-spacing="0">24.8 mV</text>
+<text x="662" y="531" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#112B40" letter-spacing="0">Repeat</text>
+<rect x="760" y="510" width="320" height="28" fill="#AD4B12" rx="3" />
+<text x="1093" y="532" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="22" font-weight="700" fill="#A0460D" letter-spacing="0">32.0 mV</text>
+<line x1="1070" y1="363" x2="1070" y2="560" stroke="#112B40" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1070" y="585" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="19" font-weight="400" fill="#476073" letter-spacing="0">31 mV</text>
+<line x1="54" y1="610" x2="1226" y2="610" stroke="#BACDD4" stroke-width="1.5" />
+<text x="54" y="655" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#112B40" letter-spacing="0">Load regulation was 1.14%. The two heavy-load ripple readings straddled the limit.</text>
+<text x="54" y="691" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#476073" letter-spacing="0">The repeat used the same nominal load. The 520 mA design point was outside the measured range.</text>
+</svg>

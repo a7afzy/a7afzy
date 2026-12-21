@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">How an 8051 reads key 4</title>
+<desc id="desc">Key 4 closes row 1, column 0. Port C reads F1h with every row high and 21h with row 1 high. The segment code is 66h.</desc>
+<rect x="0" y="0" width="1280" height="720" fill="#102639" rx="0" />
+<text x="54" y="60" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="21" font-weight="700" fill="#50E5C2" letter-spacing="1">8051 ASSEMBLY    /    8255 INTERFACE</text>
+<text x="1224" y="60" text-anchor="end" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="400" fill="#AECCD7" letter-spacing="1">SYED AFFAN WAKIL</text>
+<text x="52" y="131" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="54" font-weight="700" fill="#FFFFFF" letter-spacing="-1.1">From keypress to seven-segment display</text>
+<text x="54" y="177" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="400" fill="#AECCD7" letter-spacing="0">After entering 1, 2 and 3, pressing 4 shifts the previous digits one place to the left.</text>
+<text x="74" y="302" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#AECCD7" letter-spacing="0">R0</text>
+<text x="143" y="240" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#50E5C2" letter-spacing="0">C0</text>
+<rect x="111" y="262" width="64" height="63" fill="#203D50" rx="7" />
+<text x="143" y="305" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">1</text>
+<rect x="192" y="262" width="64" height="63" fill="#203D50" rx="7" />
+<text x="224" y="305" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">2</text>
+<rect x="273" y="262" width="64" height="63" fill="#203D50" rx="7" />
+<text x="305" y="305" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">3</text>
+<rect x="354" y="262" width="64" height="63" fill="#203D50" rx="7" />
+<text x="386" y="305" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">F</text>
+<text x="74" y="380" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#50E5C2" letter-spacing="0">R1</text>
+<text x="224" y="240" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#AECCD7" letter-spacing="0">C1</text>
+<rect x="111" y="340" width="64" height="63" fill="#50E5C2" rx="7" />
+<text x="143" y="383" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#102639" letter-spacing="0">4</text>
+<rect x="192" y="340" width="64" height="63" fill="#203D50" rx="7" />
+<text x="224" y="383" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">5</text>
+<rect x="273" y="340" width="64" height="63" fill="#203D50" rx="7" />
+<text x="305" y="383" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">6</text>
+<rect x="354" y="340" width="64" height="63" fill="#203D50" rx="7" />
+<text x="386" y="383" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">E</text>
+<text x="74" y="458" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#AECCD7" letter-spacing="0">R2</text>
+<text x="305" y="240" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#AECCD7" letter-spacing="0">C2</text>
+<rect x="111" y="418" width="64" height="63" fill="#203D50" rx="7" />
+<text x="143" y="461" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">7</text>
+<rect x="192" y="418" width="64" height="63" fill="#203D50" rx="7" />
+<text x="224" y="461" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">8</text>
+<rect x="273" y="418" width="64" height="63" fill="#203D50" rx="7" />
+<text x="305" y="461" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">9</text>
+<rect x="354" y="418" width="64" height="63" fill="#203D50" rx="7" />
+<text x="386" y="461" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">D</text>
+<text x="74" y="536" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#AECCD7" letter-spacing="0">R3</text>
+<text x="386" y="240" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="700" fill="#AECCD7" letter-spacing="0">C3</text>
+<rect x="111" y="496" width="64" height="63" fill="#203D50" rx="7" />
+<text x="143" y="539" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">A</text>
+<rect x="192" y="496" width="64" height="63" fill="#203D50" rx="7" />
+<text x="224" y="539" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">0</text>
+<rect x="273" y="496" width="64" height="63" fill="#203D50" rx="7" />
+<text x="305" y="539" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">B</text>
+<rect x="354" y="496" width="64" height="63" fill="#203D50" rx="7" />
+<text x="386" y="539" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="32" font-weight="700" fill="#FFFFFF" letter-spacing="0">C</text>
+<line x1="466" y1="236" x2="466" y2="568" stroke="#3D5A69" stroke-width="1.5" />
+<text x="507" y="273" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="700" fill="#50E5C2" letter-spacing="0">01   DETECT</text>
+<text x="507" y="310" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" letter-spacing="0">All rows high</text>
+<text x="507" y="342" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="400" fill="#AECCD7" letter-spacing="0">Port C reads F1h</text>
+<text x="507" y="399" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="700" fill="#50E5C2" letter-spacing="0">02   SCAN</text>
+<text x="507" y="436" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" letter-spacing="0">Row 1 high</text>
+<text x="507" y="468" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="400" fill="#AECCD7" letter-spacing="0">Port C reads 21h</text>
+<text x="507" y="525" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="20" font-weight="700" fill="#50E5C2" letter-spacing="0">03   LOOK UP</text>
+<text x="507" y="562" text-anchor="start" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="400" fill="#FFFFFF" letter-spacing="0">Port A gets 66h</text>
+<rect x="794" y="263" width="431" height="202" fill="#071824" rx="12" />
+<polygon points="834,308 840,314 888,314 894,308 888,302 840,302" fill="#173144"/>
+<polygon points="896,310 890,316 890,357 896,363 902,357 902,316" fill="#FFB465"/>
+<polygon points="896,367 890,373 890,414 896,420 902,414 902,373" fill="#FFB465"/>
+<polygon points="834,422 840,428 888,428 894,422 888,416 840,416" fill="#173144"/>
+<polygon points="832,367 826,373 826,414 832,420 838,414 838,373" fill="#173144"/>
+<polygon points="832,310 826,316 826,357 832,363 838,357 838,316" fill="#173144"/>
+<polygon points="834,365 840,371 888,371 894,365 888,359 840,359" fill="#173144"/>
+<polygon points="931,308 937,314 985,314 991,308 985,302 937,302" fill="#FFB465"/>
+<polygon points="993,310 987,316 987,357 993,363 999,357 999,316" fill="#FFB465"/>
+<polygon points="993,367 987,373 987,414 993,420 999,414 999,373" fill="#173144"/>
+<polygon points="931,422 937,428 985,428 991,422 985,416 937,416" fill="#FFB465"/>
+<polygon points="929,367 923,373 923,414 929,420 935,414 935,373" fill="#FFB465"/>
+<polygon points="929,310 923,316 923,357 929,363 935,357 935,316" fill="#173144"/>
+<polygon points="931,365 937,371 985,371 991,365 985,359 937,359" fill="#FFB465"/>
+<polygon points="1028,308 1034,314 1082,314 1088,308 1082,302 1034,302" fill="#FFB465"/>
+<polygon points="1090,310 1084,316 1084,357 1090,363 1096,357 1096,316" fill="#FFB465"/>
+<polygon points="1090,367 1084,373 1084,414 1090,420 1096,414 1096,373" fill="#FFB465"/>
+<polygon points="1028,422 1034,428 1082,428 1088,422 1082,416 1034,416" fill="#FFB465"/>
+<polygon points="1026,367 1020,373 1020,414 1026,420 1032,414 1032,373" fill="#173144"/>
+<polygon points="1026,310 1020,316 1020,357 1026,363 1032,357 1032,316" fill="#173144"/>
+<polygon points="1028,365 1034,371 1082,371 1088,365 1082,359 1034,359" fill="#FFB465"/>
+<polygon points="1125,308 1131,314 1179,314 1185,308 1179,302 1131,302" fill="#173144"/>
+<polygon points="1187,310 1181,316 1181,357 1187,363 1193,357 1193,316" fill="#50E5C2"/>
+<polygon points="1187,367 1181,373 1181,414 1187,420 1193,414 1193,373" fill="#50E5C2"/>
+<polygon points="1125,422 1131,428 1179,428 1185,422 1179,416 1131,416" fill="#173144"/>
+<polygon points="1123,367 1117,373 1117,414 1123,420 1129,414 1129,373" fill="#173144"/>
+<polygon points="1123,310 1117,316 1117,357 1123,363 1129,357 1129,316" fill="#50E5C2"/>
+<polygon points="1125,365 1131,371 1179,371 1185,365 1179,359 1131,359" fill="#50E5C2"/>
+<text x="1010" y="510" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" letter-spacing="0">Four digits, one active at a time</text>
+<text x="1010" y="548" text-anchor="middle" font-family="Liberation Mono,Courier New,monospace" font-size="23" font-weight="400" fill="#AECCD7" letter-spacing="0">One full scan ≈ 8.4 ms</text>
+<line x1="54" y1="609" x2="1226" y2="609" stroke="#426174" stroke-width="1.5" />
+<text x="54" y="654" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" letter-spacing="0">Refreshing the display during the key-release check prevented visible flicker.</text>
+<text x="54" y="692" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#AECCD7" letter-spacing="0">Timing estimate assumes a conventional 12 MHz, 12-clock 8051.</text>
+</svg>

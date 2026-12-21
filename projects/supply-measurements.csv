@@ -1,0 +1,4 @@
+run,load,load_current_mA,output_V,regulator_input_ripple_mV_pp,output_ripple_mV_pp
+initial,light,54.0,6.13,360,8.0
+initial,heavy,477.6,6.06,960,24.8
+repeat,heavy,,,,32.0

@@ -2,39 +2,53 @@
 
 # Testing a 6.2 V linear power supply
 
-We built a supply to turn 12 V RMS AC at 50 Hz into a regulated 6.2 V DC output. The interesting part was finding out how well that voltage held up when the load changed.
+Our five-person team built a regulated DC supply from a 12 V RMS, 50 Hz AC input. The output fell by just **70 mV** between the two loads. The ripple test was less clear. Our first reading was below the 31 mV peak-to-peak limit, but a later reading exceeded it.
 
-**My part in the team of five** was to review the specification and design options, help build the prototype, plan and carry out tests, analyse the results and contribute to the report. Teammates handled the detailed design calculations and circuit simulation.
+**My contribution** included comparing design options, assembling the prototype, planning and running tests, analysing the measurements and writing the report. My teammates carried out the detailed design calculations and circuit simulation.
+
+| Regulated supply | Resistive test loads |
+| :---: | :---: |
+| ![Bridge rectifier, reservoir capacitor and two-transistor regulator on stripboard](../assets/supply.jpg) | ![Load board with eighteen parallel 220 ohm resistors and two 56 ohm resistors in series](../assets/load-board.png) |
+
+*Prototype photographs from our team’s lab report.*
+
+## Why the load needed its own board
+
+At 6.2 V, a 12 Ω load dissipates about **3.2 W**. To share that dissipation, we connected eighteen 220 Ω resistors in parallel for a nominal 12.2 Ω load. The lighter load used two 56 Ω resistors in series. These are nominal resistance values. The results below use measured current.
 
 ## How the circuit works
 
-The bridge rectifier charges a 4,700 µF reservoir capacitor twice per input cycle. Between peaks, the capacitor supplies the load. Drawing more current causes a greater voltage drop between peaks, which shows up as ripple at the regulator input.
+The full-wave bridge charges a 4,700 µF reservoir capacitor twice per input cycle. Between peaks, the capacitor supplies the load. Increasing the current makes the capacitor discharge further, increasing ripple at the regulator input.
 
-Our regulator uses a 4.7 V Zener reference, a feedback divider and two transistors. When the output falls, the feedback voltage falls with it. The control transistor draws less current from the pass transistor’s base drive, so the pass transistor can supply more current to the load.
+The regulator uses a 4.7 V Zener reference, a feedback divider and two transistors. When the output falls, the divider voltage falls with it. The control transistor then draws less current from the pass transistor’s base drive, allowing the pass transistor to supply more current to the load.
 
 ## What we measured
 
-We measured DC voltage and load current with a multimeter. For ripple, we used AC coupling on the oscilloscope and recorded peak-to-peak voltages. These are our first set of measurements.
+We used a multimeter for the DC output and load current, and an AC-coupled oscilloscope for peak-to-peak ripple.
 
-| Quantity | Lighter load | Heavier load |
+![Both DC levels and the initial and repeat output ripple measurements compared with the 31 mV limit](../assets/supply-results.svg)
+
+| First test | Lighter load | Heavier load |
 | --- | ---: | ---: |
 | Load current | 54.0 mA | 477.6 mA |
 | DC output | 6.13 V | 6.06 V |
 | Regulator input ripple | 360 mV p-p | 960 mV p-p |
 | Output ripple | 8.0 mV p-p | 24.8 mV p-p |
 
-The output fell by 70 mV. Relative to the lighter-load voltage, that gives **1.14% load regulation** over the measured interval.
+[Open the measurement data (CSV)](supply-measurements.csv) · Blank repeat-test fields indicate values omitted from this comparison.
+
+Using the lighter-load voltage as the reference, **load regulation was 1.14%** across the measured interval.
 
 ```text
 (6.13 − 6.06) / 6.13 × 100 = 1.14%
 ```
 
-Both DC readings fell inside the 6.2 V ±10% voltage band. The highest recorded current was 477.6 mA, so these tests leave the 520 mA design point unverified.
+Both outputs were inside the 6.2 V ±10% band, and the measured regulation was below our 5% limit. Our highest measured current was 477.6 mA, so the 520 mA design point remains unverified.
 
 ## Why I would repeat the ripple test
 
-A later heavy-load trace showed about 32 mV p-p after several minutes, up from 24.8 mV p-p. That puts the two readings on opposite sides of our 31 mV p-p target. We also found that the point where we referenced the probe affected what appeared on the scope.
+At the heavier load, we initially measured 24.8 mV p-p. Several minutes into a later test we saw about 32 mV p-p. Those two readings sit on opposite sides of the 31 mV limit. We also saw that the probe reference affected the trace, so the measurements alone cannot tell us how much of the change came from warming up.
 
-I would repeat the test at a fixed load, keep the probe directly across the output with the same scope settings, and record elapsed time and temperature. That would help distinguish changes in the circuit from changes in the measurement setup. A separate input-voltage sweep at fixed load would let me assess line regulation independently.
+I would repeat the test at a fixed load with the probe directly across the output, hold the scope settings constant and record elapsed time and temperature. I would assess line regulation separately by varying the input voltage at a fixed load.
 
 [Back to projects](https://github.com/a7akz)

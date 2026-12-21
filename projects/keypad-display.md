@@ -1,10 +1,18 @@
 [Affan Wakil](https://github.com/a7akz) / Embedded systems
 
-# Why a held key made my display flicker
+# Scanning a keypad without making the display flicker
+
+<img align="right" width="210" src="../assets/keypad-demo.gif" alt="Bench demonstration showing four presses of E and F clearing all four digits">
 
 I wrote an 8051 assembly program to read a 4 × 4 keypad and drive four seven-segment digits through an 8255 programmable peripheral interface. I wanted one entry per press, even when I kept a finger on the key.
 
-The keypad and display shared a timing problem. The software had to wait for a key to be released while still giving every display digit a turn.
+A delay helped confirm that a key had been released, but the display still needed regular updates. I tested what happened when I replaced the display routine with a plain delay. Pressing a key made the display flicker.
+
+**Bench demo** · I press E four times, then F to clear the display. The clip runs at half speed so you can follow each entry.
+
+<br clear="right">
+
+![Worked example for the number 4, showing the keypad, port reads, segment lookup and four-digit display](../assets/keypad-scan.svg)
 
 ## Interface
 
@@ -15,11 +23,17 @@ The keypad and display shared a timing problem. The software had to wait for a k
 | C, upper four bits | Keypad rows | Drive the row being scanned |
 | C, lower four bits | Keypad columns | Read the active column |
 
-I first checked for a press with every row high. That told me the column, but several keys shared each column. Driving one row at a time let me identify the key and look up its segment pattern. Each new character shifted the previous entries one place along. The F key cleared all four digits.
+### Following the 4 key through the circuit
 
-## A useful comparison
+1. With all four rows high, pressing 4 pulls column 0 high. Port C reads `F1h`. That identifies the column, but 1, 4, 7 and A all share it.
+2. I drive one row high at a time. When row 1 is high, Port C reads `21h`, identifying row 1 and column 0.
+3. The lookup table gives the segment pattern `66h` for 4. The previous entries shift left, and the new digit appears on the right.
 
-With a plain delay in the key-handling path, the display visibly flickered when I pressed or held a key. Using the display routine during the wait kept the digits refreshing. I disabled all digits before changing the segment pattern, then selected the next digit.
+The F key clears all four digits.
+
+## Keeping the display refreshed
+
+The program checks for release twice, with one display scan between the checks. That gives the contacts time to settle while each digit gets a turn. Before changing the segment pattern, I blank all four digits, write the next pattern and then enable its digit.
 
 I estimated a complete scan at about 8.4 ms, or roughly 120 Hz, assuming a conventional 12 MHz, 12-clock 8051. That figure comes from instruction timing.
 
