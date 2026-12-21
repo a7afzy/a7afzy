@@ -1,4 +1,4 @@
-[Affan Wakil](https://github.com/a7akz) / Analogue electronics
+[Affan Wakil](https://github.com/a7afzy) / Analogue electronics
 
 # Testing a 6.2 V linear power supply
 
@@ -51,4 +51,4 @@ At the heavier load, we initially measured 24.8 mV p-p. Several minutes into a l
 
 I would repeat the test at a fixed load with the probe directly across the output, hold the scope settings constant and record elapsed time and temperature. I would assess line regulation separately by varying the input voltage at a fixed load.
 
-[Back to projects](https://github.com/a7akz)
+[Back to projects](https://github.com/a7afzy)

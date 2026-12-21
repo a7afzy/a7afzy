@@ -1,4 +1,4 @@
-[Affan Wakil](https://github.com/a7akz) / Embedded systems
+[Affan Wakil](https://github.com/a7afzy) / Embedded systems
 
 # Scanning a keypad without making the display flicker
 
@@ -48,4 +48,4 @@ I estimated a complete scan at about 8.4 ms, or roughly 120 Hz, assuming a conve
 
 The release check suppresses repeated entries while a key is held. It does not independently debounce the first contact. For more consistent refresh timing, I would test a timer-driven display routine and make sure it could never interrupt a keypad transaction halfway through an 8255 bus operation.
 
-[Back to projects](https://github.com/a7akz)
+[Back to projects](https://github.com/a7afzy)

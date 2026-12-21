@@ -1,4 +1,4 @@
-[Affan Wakil](https://github.com/a7akz) / Communications and networks
+[Affan Wakil](https://github.com/a7afzy) / Communications and networks
 
 # What can go wrong after a host gets an IP address?
 
@@ -37,4 +37,4 @@ For example, suppose a laptop receives an eight-hour lease at 09:00 and the DHCP
 - [RFC 2131, sections 3.1 and 4.4.5](https://www.rfc-editor.org/rfc/rfc2131) — initial allocation and lease renewal
 - [RFC 2132, sections 3 and 9](https://www.rfc-editor.org/rfc/rfc2132) — subnet mask, routers, DNS servers and DHCP options
 
-[Back to projects](https://github.com/a7akz)
+[Back to projects](https://github.com/a7afzy)
