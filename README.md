@@ -1,6 +1,6 @@
 # Syed Affan Wakil
 
-I’m Affan, a second-year Electrical and Electronic Engineering student at **Queen Mary University of London**. I’m looking for a **12-month industrial placement starting in summer 2027**.
+I’m Affan, a second-year Electrical and Electronic Engineering student at **Queen Mary University of London**. I’m looking for an **internship, industrial placement or degree apprenticeship starting in summer 2027**.
 
 I like building things and finding out where my calculations and measurements disagree. When our power supply passed one ripple test and missed the next, I wanted to find out how much of the difference came from the circuit and how much came from the way we measured it.
 
