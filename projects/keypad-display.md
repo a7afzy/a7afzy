@@ -44,8 +44,14 @@ I estimated a complete scan at about 8.4 ms, or roughly 120 Hz, assuming a conve
 | Hold a single key | One entry until release |
 | Press a second key while holding the first | The second key could be ignored |
 
-## Design limit
+## What happens if I hold down two keys?
 
-The release check suppresses repeated entries while a key is held. It does not independently debounce the first contact. For more consistent refresh timing, I would test a timer-driven display routine and make sure it could never interrupt a keypad transaction halfway through an 8255 bus operation.
+*From my lab report, section 3.4*
+
+> If I press ‘1’ and ‘2’ simultaneously, the MCU displays the key it scans and detects first. If I hold ‘1’ and then repeatedly press ‘2’, nothing changes because hiflag is still 0. The program does not register another key until it detects a release, since it was designed primarily for single-key input. This also means that if F is pressed while another key remains held, it may be ignored until both keys are released and F is pressed again.
+
+The release check prevents a held key from repeating, but it leaves the first contact undebounced. If I wanted the clear key to work during another press, I’d need to keep scanning for F while waiting for the first key to be released.
+
+For more consistent refresh timing, I would test a timer-driven display routine and make sure it could never interrupt a keypad transaction halfway through an 8255 bus operation.
 
 [Back to projects](https://github.com/a7afzy)

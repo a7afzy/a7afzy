@@ -2,7 +2,7 @@
 
 I’m Affan, a second-year Electrical and Electronic Engineering student at **Queen Mary University of London**. I’m looking for a **12-month industrial placement starting in summer 2027**.
 
-I’m particularly interested in RF and communications, embedded control and power electronics. I like finding out where the calculations and the bench disagree. When our power supply passed one ripple test and missed the next, I wanted to know how much came from the circuit and how much came from the way we measured it.
+I like building things and finding out where my calculations and measurements disagree. When our power supply passed one ripple test and missed the next, I wanted to find out how much of the difference came from the circuit and how much came from the way we measured it.
 
 [LinkedIn](https://www.linkedin.com/in/affanwakil/) · [Motor controller repository](https://github.com/a7afzy/dc-motor-controller-stm32) · [Engineering log](https://github.com/a7afzy/dc-motor-controller-stm32/blob/main/docs/project_logs.md)
 
@@ -19,4 +19,5 @@ I’m particularly interested in RF and communications, embedded control and pow
 - **[IPv4 networks and DHCP](https://github.com/a7afzy/a7afzy/blob/main/projects/ipv4-dhcp.md)** — I configured multi-router networks in Packet Tracer and wrote about why a device with an IP address can still lose connectivity.
 - **SUMO competition robot** — I took a leading role in our team’s build, soldered the driver and sensor circuits, assembled the robot and wrote Arduino code. We tested its response to sensors before competing.
 - **Console controller repairs** — I traced stick drift and damaged connections using schematics and a multimeter, replaced faulty parts and tested each controller before resale.
-- **Analogue timing circuit** — I led a team building an astable multivibrator for a buzzer. We checked the waveform against a 60% duty-cycle target on an oscilloscope.
+- **[Traffic-light system specification](https://github.com/a7afzy/a7afzy/blob/main/projects/traffic-lights.md)** — I led the research and specification for a group project on pedestrian crossings. We looked at how to give emergency vehicles priority while allowing people enough time to cross.
+- **Astable multivibrator and buzzer** — I led the team that built and soldered the circuit. We used an oscilloscope to check the output frequency and compare the duty cycle with our 60% target.
