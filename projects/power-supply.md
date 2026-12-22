@@ -2,6 +2,8 @@
 
 # Testing a 6.2 V linear power supply
 
+**[6.2 V power supply test report (PDF, 3 pages)](https://github.com/a7afzy/a7afzy/blob/main/reports/6V2-Power-Supply.pdf)**
+
 Our five-person team built a regulated DC supply from a 12 V RMS, 50 Hz AC input. The output fell by just **70 mV** between the two loads. The ripple test was less clear. Our first reading was below the 31 mV peak-to-peak limit, but a later reading exceeded it.
 
 **My contribution** included comparing design options, assembling the prototype, planning and running tests, analysing the measurements and writing the report. My teammates carried out the detailed design calculations and circuit simulation.

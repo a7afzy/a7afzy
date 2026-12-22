@@ -2,6 +2,8 @@
 
 # What can go wrong after a host gets an IP address?
 
+**[IPv4 and DHCP technical report (PDF, 3 pages)](https://github.com/a7afzy/a7afzy/blob/main/reports/IPv4-and-DHCP.pdf)**
+
 I configured multi-router IPv4 networks in Cisco Packet Tracer using variable-length subnet masks and RIPv2. I checked connectivity with ping and traceroute, then checked DNS and HTTP separately. Alongside those labs, I wrote a report on how DHCPv4 supplies host configuration.
 
 ## Start with the symptom

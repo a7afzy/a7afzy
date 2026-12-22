@@ -2,6 +2,8 @@
 
 # Scanning a keypad without making the display flicker
 
+**[8051 keypad and display lab report (PDF, 3 pages)](https://github.com/a7afzy/a7afzy/blob/main/reports/8051-Keypad-Display.pdf)**
+
 <img align="right" width="210" src="../assets/keypad-demo.gif" alt="Bench demonstration showing four presses of E and F clearing all four digits">
 
 I wrote an 8051 assembly program to read a 4 × 4 keypad and drive four seven-segment digits through an 8255 programmable peripheral interface. I wanted one entry per press, even when I kept a finger on the key.
